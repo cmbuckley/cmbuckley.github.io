@@ -1,12 +1,6 @@
 @use "../config";
 
 // Text Selection Styling
-::-moz-selection {
-    background: var(--color-primary);
-    color: var(--color-btn-fg);
-}
-
-// these are separate because Chrome doesn't like them being on the same selector
 ::selection {
     background: var(--color-primary);
     color: var(--color-btn-fg);
@@ -55,9 +49,11 @@ LINK STYLING
 
 a {
     color: var(--color-primary);
+    text-decoration-skip-ink: none;
 
     &:hover {
         color: var(--color-primary-hover);
+        text-decoration-thickness: 3px;
     }
 }
 
